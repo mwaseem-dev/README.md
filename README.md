@@ -1,57 +1,26 @@
-# Hi 👋, I'm Muhammad Waseem
+### Hi 👋, I'm Muhammad Waseem
 
-🚀 Full Stack Developer | Laravel | .NET | Angular  
-💡 I build real-world web applications with clean architecture and scalable backend systems  
-🎯 Focused on improving backend development and becoming a professional Software Engineer
-
----
-
-## 🧠 About Me
-- 💻 Full Stack Developer using Laravel & .NET
-- 🏗️ Interested in scalable backend systems and REST APIs
-- 📚 Always learning modern web development practices
-- 🎯 Goal: Join a product-based company as a Software Engineer
+🚀 Laravel & PHP Developer | Building real-world, production-grade web applications
+💡 Currently working as a Junior Software Engineer, delivering live client projects
+🎯 Focused on writing clean, scalable backend systems and REST APIs
 
 ---
 
-## 🛠️ Tech Stack
-
-**Backend:**
-- Laravel
-- ASP.NET Core
-- REST APIs
-
-**Frontend:**
-- Angular
-- HTML, CSS, Bootstrap
-
-**Database:**
-- MySQL
-- SQL Server
-
-**Tools:**
-- Git & GitHub
-- Postman
-- VS Code
+### About Me
+- 💻 Full Stack Developer specializing in Laravel, PHP, and MySQL
+- 🏥 Delivered a live production website (HelpStar Care) for a US-based healthcare client
+- 🔧 Experienced with RESTful APIs, MVC architecture, and clean code principles
+- 📚 Actively learning and applying modern development practices
+- 🎯 Goal: Grow into a strong backend/full-stack engineer at a product-based company
 
 ---
 
-## 🚀 Featured Projects
-
-### 🕒 Base & Bezel (Watch Store System)
-A Laravel-based e-commerce style project for managing watches and rings with product and inventory management features.
-
-🔗 https://github.com/mwaseem-dev/base-bezel
+### 🛠️ Tech Stack
+**Backend:** PHP, Laravel, MySQL, RESTful APIs
+**Frontend:** HTML5, CSS3, JavaScript, Bootstrap 5, Tailwind CSS
+**Tools:** Git, GitHub, Postman, VS Code
 
 ---
 
-## 📊 GitHub Stats
-
-
----
-
-## 📫 Connect with Me
-
-- 🔗 LinkedIn: https://www.linkedin.com/in/muhammadwaseemdev  
-- 📧 Email: wasi6844@gmail.com
-- 🐙 GitHub: https://github.com/mwaseem-dev
+### 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/muhammadwaseemdev/) | 📧 wasi6844@gmail.com
